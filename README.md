@@ -53,5 +53,5 @@ python -m pytest              # тэсты, сетка і ключы не пат
 ## Раклад
 
 Workflow `.github/workflows/harvest.yml` запускае Cloudflare Worker з суседняга
-рэпазіторыя [mashninski-site-strymy](https://github.com/mashninski/mashninski-site-strymy)
+рэпазіторыя [mashninski-site-strymy](https://github.com/mashninski-dev/mashninski-site-strymy)
 раз на дзве гадзіны. Уласны `schedule` GitHub — запасны.

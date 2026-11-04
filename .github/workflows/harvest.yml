@@ -202,7 +202,7 @@ jobs:
         if: ${{ !cancelled() && env.PIPELINE == 'on' && steps.guard.outcome == 'success' }}
         uses: actions/checkout@v7
         with:
-          repository: mashninski/mashninski-site
+          repository: mashninski-dev/mashninski-site
           ref: ${{ env.SITE_BRANCH }}
           token: ${{ secrets.AI_NEWS_SITE_TOKEN }}
           path: site

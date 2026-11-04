@@ -49,7 +49,7 @@ ENV_FILE = ROOT / ".env.local"
 
 TOKEN_ENV = "AI_NEWS_SITE_TOKEN"
 REPO_ENV = "AI_NEWS_SITE_GITHUB"        # owner/repo — для проверки на другом репозитории
-DEFAULT_REPO = "mashninski/mashninski-site"
+DEFAULT_REPO = "mashninski-dev/mashninski-site"
 API = "https://api.github.com"
 
 CONTENT_DIR = "content/naviny"
